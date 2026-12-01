@@ -15,10 +15,8 @@ I build on-premise industrial AI systems
 - **Scoped physics-informed surrogates (PINNs / Gray-Box UDEs):** Inferring machine thermal settling dynamics from sparse commissioning cycles (6 shots) with exact conservation constraints.
 - **Computable benchmarks over LLM-as-judge:** Evaluating retrieval, permissions, and diagnostic pipelines against SQL-verifiable synthetic worlds and exact statistical tests.
 
-#### Background
-- **Education:** B.Sc. Computer Science & B.Sc. Economics — Heinrich Heine University Düsseldorf (HHU).
-- **Prior Production Work:** Automated legacy-ERP Master's admissions workflows at HHU Düsseldorf, processing thousands of applicant documents per semester.
 
----
+
+ **Education:** B.Sc. Computer Science & B.Sc. Economics — Heinrich Heine University Düsseldorf (HHU).
 
 [Website](https://compbrain.de) · [Compbrain-labs](https://github.com/Compbrain-labs) · [LinkedIn](https://www.linkedin.com/in/paul-spenlen) · [Paul.Spenlen@compbrain.de](mailto:Paul.Spenlen@compbrain.de)
