@@ -1,8 +1,8 @@
 ### Paul Spenlen
 
-**Co-Founder & CTO at [CompBrain](https://compbrain.de) ([`Compbrain-labs`](https://github.com/Compbrain-labs))** · Düsseldorf / Bonn, Germany
+**Co-Founderat [CompBrain](https://compbrain.de) ([`Compbrain-labs`](https://github.com/Compbrain-labs))** · Düsseldorf / Bonn, Germany
 
-I build on-premise industrial AI systems that run on standard plant hardware (≤ 8 GB VRAM) without cloud lock-in or employee tracking (`GDPR` / `BetrVG §87`).
+I build on-premise industrial AI systems
 
 #### Public Research & Benchmarks
 
