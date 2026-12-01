@@ -1,6 +1,6 @@
 ### Paul Spenlen
 
-**Co-Founderat [CompBrain](https://compbrain.de) ([`Compbrain-labs`](https://github.com/Compbrain-labs))** · Düsseldorf / Bonn, Germany
+**Co-Founder at [CompBrain](https://compbrain.de) ([`Compbrain-labs`](https://github.com/Compbrain-labs))** · Düsseldorf / Bonn, Germany
 
 I build on-premise industrial AI systems
 
